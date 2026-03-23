@@ -1,0 +1,11 @@
+Claim_ID,Member_ID,Provider_ID,Date_of_Service,Claim_Amount,Paid_Amount,Claim_Status,Service_Type,Region_x,Age,Gender,Plan_Type,Chronic_Condition,Region_y,Provider_Name,Specialty,Facility_Type,Region
+1001,M001,P01,2024-01-15,1200,1000,Approved,Inpatient,South,45,Male,PPO,Yes,South,Spartanburg Medical Center,Cardiology,Hospital,South
+1002,M002,P03,2024-01-20,300,0,Denied,Outpatient,West,29,Female,HMO,No,West,WestCare Physicians,General Medicine,Clinic,West
+1003,M003,P02,2024-02-05,500,450,Approved,Outpatient,South,52,Male,PPO,Yes,South,Upstate Clinic,Primary Care,Clinic,East
+1004,M004,P04,2024-02-18,2000,1800,Approved,Emergency,East,61,Female,POS,Yes,East,East Emergency Group,Emergency,Hospital,East
+1005,M005,P01,2024-03-02,700,0,Denied,Inpatient,South,38,Male,HMO,No,South,Spartanburg Medical Center,Cardiology,Hospital,South
+1006,M006,P03,2024-03-10,150,150,Approved,Outpatient,West,27,Female,PPO,No,West,WestCare Physicians,General Medicine,Clinic,West
+1007,M007,P05,2024-03-25,4000,3500,Approved,Inpatient,North,70,Male,Medicare,Yes,North,North Health Services,Internal Medicine,Clinic,North
+1008,M008,P02,2024-04-01,600,550,Approved,Outpatient,East,34,Female,HMO,No,East,Upstate Clinic,Primary Care,Clinic,East
+1009,M009,P04,2024-04-12,2500,2000,Approved,Emergency,South,55,Male,PPO,Yes,South,East Emergency Group,Emergency,Hospital,East
+1010,M010,P05,2024-04-20,800,0,Denied,Outpatient,North,41,Female,POS,No,North,North Health Services,Internal Medicine,Clinic,North

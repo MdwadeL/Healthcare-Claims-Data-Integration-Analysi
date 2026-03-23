@@ -1,0 +1,11 @@
+Member_ID,Age,Gender,Plan_Type,Chronic_Condition,Region
+M001,45,Male,PPO,Yes,South
+M002,29,Female,HMO,No,West
+M003,52,Male,PPO,Yes,South
+M004,61,Female,POS,Yes,East
+M005,38,Male,HMO,No,South
+M006,27,Female,PPO,No,West
+M007,70,Male,Medicare,Yes,North
+M008,34,Female,HMO,No,East
+M009,55,Male,PPO,Yes,South
+M010,41,Female,POS,No,North

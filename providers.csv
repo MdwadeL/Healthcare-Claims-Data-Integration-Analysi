@@ -1,0 +1,6 @@
+Provider_ID,Provider_Name,Specialty,Facility_Type,Region
+P01,Spartanburg Medical Center,Cardiology,Hospital,South
+P02,Upstate Clinic,Primary Care,Clinic,East
+P03,WestCare Physicians,General Medicine,Clinic,West
+P04,East Emergency Group,Emergency,Hospital,East
+P05,North Health Services,Internal Medicine,Clinic,North
